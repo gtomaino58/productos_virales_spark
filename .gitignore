@@ -1,0 +1,69 @@
+# =========================
+# Datasets grandes
+# =========================
+
+data/purchases.csv
+data/*.csv
+
+# Si quieres permitir solo products.csv
+!data/products.csv
+
+
+# =========================
+# Resultados de Spark
+# =========================
+
+output/
+output/*
+!output/.gitkeep
+
+
+# =========================
+# Archivos temporales Python
+# =========================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.cache
+
+
+# =========================
+# Archivos de sistema
+# =========================
+
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+
+# =========================
+# Archivos de entorno
+# =========================
+
+.env
+.env.*
+
+
+# =========================
+# Jupyter (si se usan)
+# =========================
+
+.ipynb_checkpoints/
+
+
+# =========================
+# Archivos grandes opcionales
+# =========================
+
+*.parquet
+*.delta
+*.orc
+*.avro
